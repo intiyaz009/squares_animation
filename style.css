@@ -21,7 +21,7 @@ body{
 
 .con{
     background-color: blue;
-    animation: rotating 2s linear infinite;
+    animation: rotating 5s linear infinite;
 }
 
 @keyframes rotating {
@@ -31,7 +31,7 @@ body{
 }
 
 .con span{
-    animation: de-rotating 4s linear infinite;
+    animation: de-rotating 1s linear infinite;
 }
 
 @keyframes de-rotating {
@@ -68,4 +68,5 @@ body{
     top: -80px;
     left: -80px;
     background-color: lawngreen;
+
 }
